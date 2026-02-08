@@ -103,3 +103,13 @@ document.addEventListener("keydown", function event (){
         gameStarted = true;
     }
 });
+
+document.addEventListener("click", function event (){
+    
+    gameOver = false;
+    
+    if(gameStarted === false){
+        nextSequence();
+        gameStarted = true;
+    }
+});
